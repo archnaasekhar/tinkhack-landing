@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TinkHack 2025 | TinkerHub MEC</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Dark Mode Toggle -->
+  <button id="theme-toggle">🌙</button>
+
+  <!-- Hero / Event Overview -->
+  <section id="hero">
+    <h1>TinkHack 2025</h1>
+    <p class="tagline"><span id="typed-text"></span></p>
+    <button onclick="scrollToSection('registration')">Register Now</button>
+    <!-- Scroll Indicator -->
+    <div id="scroll-indicator">&#8595;</div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <h2>Timeline</h2>
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-item hidden">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>📢 Registration Opens</h3>
+          <p>October 1, 2025</p>
+        </div>
+      </div>
+      <div class="timeline-item hidden">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>⌛ Registration Closes</h3>
+          <p>October 20, 2025</p>
+        </div>
+      </div>
+      <div class="timeline-item hidden">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>💻 Hackathon Day 1</h3>
+          <p>October 25, 2025</p>
+        </div>
+      </div>
+      <div class="timeline-item hidden">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>🚀 Hackathon Day 2 + Results</h3>
+          <p>October 26, 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration -->
+  <section id="registration" class="glass-card">
+    <h2>Register</h2>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Team Name" required>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Sponsors -->
+  <section id="sponsors" class="glass-card">
+    <h2>Our Sponsors</h2>
+    <div class="sponsor-logos">
+      <div class="sponsor">Sponsor 1</div>
+      <div class="sponsor">Sponsor 2</div>
+      <div class="sponsor">Sponsor 3</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:tinkerhub@mec.ac.in">tinkerhub@mec.ac.in</a></p>
+    <div class="social-icons">
+      <a href="#" class="social">Instagram</a>
+      <a href="#" class="social">Twitter</a>
+      <a href="#" class="social">LinkedIn</a>
+    </div>
+    <p>© 2025 TinkerHub MEC</p>
+  </section>
+
+  <script src="script.js"></script>
+  <script src="bg.js"></script>
+</body>
+</html>
